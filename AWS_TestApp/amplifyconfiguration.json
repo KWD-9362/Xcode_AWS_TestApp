@@ -1,0 +1,27 @@
+{
+  "auth": {
+    "plugins": {
+      "awsCognitoAuthPlugin": {
+        "CognitoUserPool": {
+          "Default": {
+            "Region": "us-east-1",
+            "PoolId": "us-east-1_S34SQD48h",
+            "AppClientId": "178rjeh76lqrb76lr2serkfp5e"
+          }
+        },
+        "Auth": {
+          "Default": {
+            "authenticationFlowType": "USER_SRP_AUTH",
+            "OAuth": {
+              "WebDomain": "https://us-east-1s34sqd48h.auth.us-east-1.amazoncognito.com",
+              "AppClientId": "178rjeh76lqrb76lr2serkfp5e",
+              "SignInRedirectURI": "smartbottle://auth/",
+              "SignOutRedirectURI": "smartbottle://signout/",
+              "Scopes": ["openid", "email"]
+            }
+          }
+        }
+      }
+    }
+  }
+}
